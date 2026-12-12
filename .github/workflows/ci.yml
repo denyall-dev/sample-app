@@ -4,8 +4,9 @@
 #   to <org>/deployment apps/sample-app/ -> Argo CD in the lab rolls it out.
 #
 # Runs on GitHub-hosted runners by default. To use the self-hosted runners from
-# `./lab runner` (private repositories only), set the repository or organization
-# variable RUNS_ON to `self-hosted`.
+# `./lab runner` (private repositories only), set the repository variable
+# RUNS_ON to `self-hosted`. A repository variable: on a free organization,
+# private repositories do not get organization variables.
 name: ci
 
 on:

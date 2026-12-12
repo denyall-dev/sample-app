@@ -18,7 +18,7 @@ push to main → test → ghcr.io/<org>/sample-app:<sha> → commit to <org>/dep
 | --- | --- | --- |
 | `DEPLOY_KEY` secret | this repository | Created by `./lab deploy-key sample-app`: write access to the deployment repository only |
 | `DEPLOYMENT_REPO` variable | optional | Default `<org>/deployment` |
-| `RUNS_ON` variable | optional | `self-hosted` to use the lab's runners (private repositories only) |
+| `RUNS_ON` variable | this repository, optional | `self-hosted` to use the lab's runners (private repositories only; an organization variable does not reach private repositories on the free plan) |
 
 Run locally: `go test ./... && go run .` then `curl localhost:8080`.
 
